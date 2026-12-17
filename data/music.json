@@ -1,0 +1,302 @@
+[
+  {
+    "id": "M001",
+    "title": "We Will Rock You",
+    "artist": "Queen",
+    "album": "News of the World",
+    "year": "1977",
+    "duration_sec": 121,
+    "youtube_url": "https://youtu.be/-tJYN-eG1zk?si=6Js5GxOUgRGOmroG",
+    "lrc_file": "we-will-rock-you.lrc"
+  },
+  {
+    "id": "M002",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "album": "A Night At The Opera",
+    "year": "1975",
+    "duration_sec": 359,
+    "youtube_url": "https://youtu.be/fJ9rUzIMcZQ?si=qpY61SpjtDyeFXFU",
+    "lrc_file": "bohemian-rhapsody.lrc"
+  },
+  {
+    "id": "M003",
+    "title": "Killer Queen",
+    "artist": "Queen",
+    "album": "Sheer Heart Attack",
+    "year": "1974",
+    "duration_sec": 191,
+    "youtube_url": "https://youtu.be/2ZBtPf7FOoM?si=1XHElak_huby3sq8",
+    "lrc_file": "killer-queen.lrc"
+  },
+  {
+    "id": "M004",
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "album": "The Game",
+    "year": "1980",
+    "duration_sec": 218,
+    "youtube_url": "https://youtu.be/rY0WxgSXdEE?si=PbFA4gTZKqeKNHki",
+    "lrc_file": "another-one-bites-the-dust.lrc"
+  },
+  {
+    "id": "M005",
+    "title": "We Are The Champions",
+    "artist": "Queen",
+    "album": "News Of The World",
+    "year": "1977",
+    "duration_sec": 184,
+    "youtube_url": "https://youtu.be/04854XqcfCY?si=lZkWVvGfhCMak9rR",
+    "lrc_file": "we-are-the-champions.lrc"
+  },
+  {
+    "id": "M006",
+    "title": "Hold On",
+    "artist": "Wilson Phillips",
+    "album": "Wilson Phillips",
+    "year": "1990",
+    "duration_sec": 220,
+    "youtube_url": "https://youtu.be/uIbXvaE39wM?si=s5eS6W37pYVy7tpA",
+    "lrc_file": "hold-on.lrc"
+  },
+  {
+    "id": "M007",
+    "title": "In The Air Tonight",
+    "artist": "Phil Collins",
+    "album": "Face Value",
+    "year": "1981",
+    "duration_sec": 283,
+    "youtube_url": "https://youtu.be/YkADj0TPrJA?si=senTS5GorV-mcO0u",
+    "lrc_file": "in-the-air-tonight.lrc"
+  },
+  {
+    "id": "M008",
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "album": "The Best Of Whitney Houston",
+    "year": "1992",
+    "duration_sec": 274,
+    "youtube_url": "https://youtu.be/3JWTaaS7LdU?si=29JL0wBR2-rS-Ih3",
+    "lrc_file": "i-will-always-love-you.lrc"
+  },
+  {
+    "id": "M009",
+    "title": "Let It Go",
+    "artist": "Idina Menzel",
+    "album": "Frozen",
+    "year": "2013",
+    "duration_sec": 225,
+    "youtube_url": "https://youtu.be/YVVTZgwYwVo?si=W3N6IyMtABjZpwYF",
+    "lrc_file": "let-it-go.lrc"
+  },
+  {
+    "id": "M010",
+    "title": "Summer Nights",
+    "artist": "John Travolta & Olivia Newton-John",
+    "album": "Grease",
+    "year": "1978",
+    "duration_sec": 208,
+    "youtube_url": "https://youtu.be/Hb07iXvxHhI?si=osVhk2XcsCWCzukx",
+    "lrc_file": "summer-nights.lrc"
+  },
+  {
+    "id": "M011",
+    "title": "Supercalifragilisticexpialidocious",
+    "artist": "Julie Andrews",
+    "album": "Mary Poppins",
+    "year": "1964",
+    "duration_sec": 128,
+    "youtube_url": "https://youtu.be/2Yq9Ebipbb8?si=KSPHeryWXtoAPC3Y",
+    "lrc_file": "supercalifragilisticexpialidocious.lrc"
+  },
+  {
+    "id": "M012",
+    "title": "Tomorrow",
+    "artist": "cast",
+    "album": "ANNIE",
+    "year": "1982",
+    "duration_sec": 170,
+    "youtube_url": "https://youtu.be/6PtdpI-D6mM?si=mQavOH0kcf-Fu9hV",
+    "lrc_file": "tomorrow.lrc"
+  },
+  {
+    "id": "M013",
+    "title": "Time Warp",
+    "artist": "cast",
+    "album": "The Rocky Horror Picture Show",
+    "year": "1975",
+    "duration_sec": 255,
+    "youtube_url": "https://youtu.be/u1O2-oFmWXM?si=ub2bHV4bkNzMGg8p",
+    "lrc_file": "time-warp.lrc"
+  },
+  {
+    "id": "M014",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "album": "Curtain Call: The Hits",
+    "year": "2002",
+    "duration_sec": 327,
+    "youtube_url": "https://youtu.be/xFYQQPAOz7Y?si=3_YSzP7kVwjBuVzT",
+    "lrc_file": "lose-yourself.lrc"
+  },
+  {
+    "id": "M015",
+    "title": "Baby Got Back",
+    "artist": "Sir Mix-a-Lot",
+    "album": "Mack Daddy",
+    "year": "1992",
+    "duration_sec": 253,
+    "youtube_url": "https://youtu.be/X53ZSxkQ3Ho?si=YSboPfS1cHEfM7LO",
+    "lrc_file": "baby-got-back.lrc"
+  },
+  {
+    "id": "M016",
+    "title": "Ice Ice Baby",
+    "artist": "Vanilla Ice",
+    "album": "Vanilla Ice Is Back! - Hip Hop Classics",
+    "year": "1989",
+    "duration_sec": 237,
+    "youtube_url": "https://youtu.be/rog8ou-ZepE?si=ZcNWCZVXarnKR800",
+    "lrc_file": "ice-ice-baby.lrc"
+  },
+  {
+    "id": "M017",
+    "title": "Jump Around",
+    "artist": "House of Pain",
+    "album": "House of Pain",
+    "year": "1992",
+    "duration_sec": 241,
+    "youtube_url": "https://youtu.be/XhzpxjuwZy0?si=OEhBpoNhc_7DOJun",
+    "lrc_file": "jump-around.lrc"
+  },
+  {
+    "id": "M018",
+    "title": "Rap God",
+    "artist": "Eminem",
+    "album": "The Marshall Mathers LP2",
+    "year": "2013",
+    "duration_sec": 369,
+    "youtube_url": "https://youtu.be/XbGs_qK2PQA?si=HR-h2hWl61Z15_8o",
+    "lrc_file": "rap-god.lrc"
+  },
+  {
+    "id": "M019",
+    "title": "It's the End of the World as We Know It (And I Feel Fine)",
+    "artist": "R.E.M.",
+    "album": "Part Lies, Part Heart, Part Truth, Part Garbage: 1982-2011",
+    "year": "1987",
+    "duration_sec": 245,
+    "youtube_url": "https://youtu.be/Z0GFRcFm-aY?si=U5qz47WXk0T7HUY2",
+    "lrc_file": "it-s-the-end-of-the-world-as-we-know-it.lrc"
+  },
+  {
+    "id": "M020",
+    "title": "Tubthumping",
+    "artist": "Chumbawamba",
+    "album": "Chumbawamba",
+    "year": "1997",
+    "duration_sec": 278,
+    "youtube_url": "https://youtu.be/yW5oTzftgjY?si=oZKNXMkssw2zEu2O",
+    "lrc_file": "tubthumping.lrc"
+  },
+  {
+    "id": "M021",
+    "title": "Total Eclipse of the Heart",
+    "artist": "Bonnie Tyler",
+    "album": "Faster Than The Speed Of Night",
+    "year": "1983",
+    "duration_sec": 333,
+    "youtube_url": "https://youtu.be/lcOxhH8N3Bo?si=tPoeK0XeatXwEwYx",
+    "lrc_file": "total-eclipse-of-the-heart.lrc"
+  },
+  {
+    "id": "M022",
+    "title": "Don't Stop Believin",
+    "artist": "Journey",
+    "album": "The Essential Journey",
+    "year": "1981",
+    "duration_sec": 250,
+    "youtube_url": "https://youtu.be/PIFUWHvSixw?si=ZvNUA9NBtKtJsogV",
+    "lrc_file": "don-t-stop-believin.lrc"
+  },
+  {
+    "id": "M023",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "album": "Hot Fuss",
+    "year": "2004",
+    "duration_sec": 227,
+    "youtube_url": "https://youtu.be/gGdGFtwCNBE?si=Fj8KJHXMaScEhq0f",
+    "lrc_file": "mr-brightside.lrc"
+  },
+  {
+    "id": "M024",
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "album": "Slippery When Wet",
+    "year": "1986",
+    "duration_sec": 248,
+    "youtube_url": "https://youtu.be/lDK9QqIzhwk?si=yUOIIR27bwEhH03x",
+    "lrc_file": "livin-on-a-prayer.lrc"
+  },
+  {
+    "id": "M025",
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "album": "Millennium",
+    "year": "1999",
+    "duration_sec": 219,
+    "youtube_url": "https://youtu.be/4fndeDfaWCg?si=Rab3WbkKDRa9byHZ",
+    "lrc_file": "i-want-it-that-way.lrc"
+  },
+  {
+    "id": "M026",
+    "title": "Single Ladies (Put a Ring on It)",
+    "artist": "Beyonc\u00e9",
+    "album": "I Am... Sasha Fierce",
+    "year": "2008",
+    "duration_sec": 200,
+    "youtube_url": "https://youtu.be/4m1EFMoRFvY?si=2pXMQRU_2I6s-hkU",
+    "lrc_file": "single-ladies.lrc"
+  },
+  {
+    "id": "M027",
+    "title": "Boyz In The Hood",
+    "artist": "Dynamite Hack",
+    "album": "Superfast",
+    "year": "2000",
+    "duration_sec": 194,
+    "youtube_url": "https://youtu.be/aeL9gagV_VA?si=gPFc1jBDFToFSQYX",
+    "lrc_file": "boyz-in-the-hood.lrc"
+  },
+  {
+    "id": "M028",
+    "title": "Sweet Caroline",
+    "artist": "Neil Diamond",
+    "album": "Brother Love's Travelling Salvation Show",
+    "year": "1969",
+    "duration_sec": 200,
+    "youtube_url": "https://youtu.be/4F_RCWVoL4s?si=fBLIBfmsPW2jo00q",
+    "lrc_file": "sweet-caroline.lrc"
+  },
+  {
+    "id": "M029",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "album": "(What's the Story) Morning Glory?",
+    "year": "1995",
+    "duration_sec": 279,
+    "youtube_url": "https://youtu.be/6hzrDeceEKc?si=_N_5IwY4JJm_DQq3",
+    "lrc_file": "wonderwall.lrc"
+  },
+  {
+    "id": "M030",
+    "title": "My Heart Will Go On",
+    "artist": "Celine Dion",
+    "album": "Let's Talk About Love",
+    "year": "1997",
+    "duration_sec": 283,
+    "youtube_url": "https://youtu.be/F2RnxZnubCM?si=CEluy5GOx30T8ZDw",
+    "lrc_file": "my-heart-will-go-on.lrc"
+  }
+]
