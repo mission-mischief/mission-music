@@ -112,8 +112,8 @@
   {
     "id": "M012",
     "title": "Tomorrow",
-    "artist": "cast",
-    "album": "ANNIE",
+    "artist": "Original Broadway Cast",
+    "album": "Annie",
     "year": "1982",
     "duration_sec": 170,
     "youtube_url": "https://youtu.be/6PtdpI-D6mM?si=mQavOH0kcf-Fu9hV",
@@ -122,7 +122,7 @@
   {
     "id": "M013",
     "title": "Time Warp",
-    "artist": "cast",
+    "artist": "Original Cast",
     "album": "The Rocky Horror Picture Show",
     "year": "1975",
     "duration_sec": 255,
